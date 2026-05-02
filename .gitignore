@@ -1,0 +1,96 @@
+# ===========================
+# Click & Order - .gitignore
+# ===========================
+
+# ⚠️ ملفات حساسة - لا ترفعها أبداً
+database.php
+config.php
+.env
+.env.local
+*.env
+
+# ملفات قاعدة البيانات المحلية
+*.sql.bak
+db_backup/
+
+# ===========================
+# أنظمة التشغيل
+# ===========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ===========================
+# IDEs والمحررات
+# ===========================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PhpStorm / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+
+# ===========================
+# PHP / Composer
+# ===========================
+vendor/
+composer.phar
+
+# ===========================
+# Logs وملفات مؤقتة
+# ===========================
+*.log
+logs/
+tmp/
+temp/
+cache/
+*.cache
+*.tmp
+
+# ===========================
+# صور المنتجات المحلية (اختياري)
+# إذا كنت لا تريد رفع الصور للـ repo
+# ===========================
+# images/products/*.jpg
+# images/products/*.png
+# images/products/*.jpeg
+# images/products/*.webp
+
+# ===========================
+# ملفات رفع الأصناف
+# ===========================
+uploads/
+
+# ===========================
+# ملفات الاختبار
+# ===========================
+test_*.php
+debug_*.php
+1.text
